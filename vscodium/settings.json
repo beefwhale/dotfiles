@@ -1,20 +1,84 @@
 {
-  "files.insertFinalNewline": true,
-  "notebook.insertFinalNewline": true,
-  "editor.autoIndentOnPaste": true,
-  "editor.formatOnPaste": true,
+  // Theme and typography
   "workbench.colorTheme": "Halcyon",
-  "diffEditor.ignoreTrimWhitespace": false,
-  // ui compactness
+  "editor.fontSize": 12,
+  "editor.fontLigatures": true,
+  "editor.lineHeight": 22,
+  "vscode_vibrancy.type": "ultra-dark",
+  "vscode_vibrancy.opacity": 0.9,
+  "vscode_vibrancy.backgroundOverride": "#171C28",
+  // Editor appearance
+  "editor.lineNumbers": "relative",
+  "editor.minimap.enabled": false,
+  "editor.scrollBeyondLastLine": false,
+  "editor.renderLineHighlight": "line",
+  "editor.cursorSmoothCaretAnimation": "explicit",
+  "editor.cursorBlinking": "smooth",
+  "editor.renderWhitespace": "selection",
+  // Code readability
+  "editor.stickyScroll.enabled": true,
+  "editor.stickyScroll.maxLineCount": 3,
+  "editor.guides.bracketPairs": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.inlayHints.enabled": "on",
+  // UI compactness
   "window.density.editorTabHeight": "compact",
   "workbench.activityBar.location": "top",
   "window.zoomLevel": 0.4,
   "explorer.compactFolders": true,
-  // cpp config
+  "window.commandCenter": false,
+  "workbench.startupEditor": "none",
+  // Editing behaviour
+  "files.insertFinalNewline": true,
+  "notebook.insertFinalNewline": true,
+  "editor.autoIndentOnPaste": true,
+  "editor.formatOnPaste": true,
+  "diffEditor.ignoreTrimWhitespace": false,
+  // C++ configuration
   "[cpp]": {
     "editor.defaultFormatter": "xaver.clang-format",
     "editor.formatOnSave": true
   },
   "clang-format.style": "{ BasedOnStyle: LLVM, IndentWidth: 4, ColumnLimit: 0 }",
   "C_Cpp.default.cppStandard": "c++20",
+  // Markdown configuration
+  "[markdown]": {
+    "diffEditor.ignoreTrimWhitespace": true
+  },
+  "workbench.colorCustomizations": {
+    "terminal.background": "#00000000",
+    "editorPane.background": "#171c2800",
+    "editorGroupHeader.tabsBackground": "#171c2800",
+    "editorGroupHeader.noTabsBackground": "#171c2800",
+    "breadcrumb.background": "#171c2800",
+    "editorGutter.background": "#171c2800",
+    "panel.background": "#171c2800",
+    "tab.activeBackground": "#171c2800",
+    "tab.unfocusedActiveBackground": "#171c2800",
+    "sideBar.background": "#171c28e6",
+    "sideBarTitle.background": "#171c28e6",
+    "activityBar.background": "#171c28e6",
+    "editor.background": "#171c28e6",
+    "tab.inactiveBackground": "#171c28e6",
+    "tab.unfocusedInactiveBackground": "#171c28e6",
+    "editorStickyScroll.background": "#171c28e6",
+    "editorStickyScrollGutter.background": "#171c28e6",
+    "sideBarStickyScroll.background": "#171c28e6",
+    "panelStickyScroll.background": "#171c28e6",
+    "terminalStickyScroll.background": "#171c28e6",
+    "minimap.background": "#171c28e6",
+    "inlineChat.background": "#171c28e6",
+    "editorWidget.background": "#171c28e6",
+    "editorHoverWidget.background": "#171c28e6",
+    "editorSuggestWidget.background": "#171c28e6",
+    "notifications.background": "#171c28e6",
+    "notificationCenterHeader.background": "#171c28e6",
+    "menu.background": "#171c28e6",
+    "quickInput.background": "#171c28e6",
+    "scmGraph.historyItemHoverLabelForeground": "#171c28e6",
+    "editor.lineHighlightBorder": "#00000000"
+  },
+  "terminal.integrated.gpuAcceleration": "off",
+  "window.systemColorTheme": "dark",
+  "window.autoDetectColorScheme": false
 }
