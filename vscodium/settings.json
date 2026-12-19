@@ -15,6 +15,7 @@
   "editor.cursorSmoothCaretAnimation": "explicit",
   "editor.cursorBlinking": "smooth",
   "editor.renderWhitespace": "selection",
+  "editor.overviewRulerBorder": false,
   // Code readability
   "editor.stickyScroll.enabled": true,
   "editor.stickyScroll.maxLineCount": 3,
@@ -76,9 +77,15 @@
     "menu.background": "#171c28e6",
     "quickInput.background": "#171c28e6",
     "scmGraph.historyItemHoverLabelForeground": "#171c28e6",
-    "editor.lineHighlightBorder": "#00000000"
+    "editor.lineHighlightBorder": "#00000000",
+    "panel.border": "#4d587066",
+    "editorGroup.border": "#4d587066",
+    "sideBar.border": "#4d587066",
+    "auxiliaryBar.border": "#4d587066",
+    "sash.hoverBorder": "#96a6cc66"
   },
   "terminal.integrated.gpuAcceleration": "off",
   "window.systemColorTheme": "dark",
-  "window.autoDetectColorScheme": false
+  "window.autoDetectColorScheme": false,
+  "workbench.sash.size": 4
 }
